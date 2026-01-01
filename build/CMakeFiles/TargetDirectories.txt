@@ -1,0 +1,3 @@
+/home/hypr/Documents/Projects/HylinClicker/build/CMakeFiles/HylinClicker.dir
+/home/hypr/Documents/Projects/HylinClicker/build/CMakeFiles/edit_cache.dir
+/home/hypr/Documents/Projects/HylinClicker/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/hypr/Documents/Projects/HylinClicker/build",
+  "command": "/usr/bin/c++ -DWXUSINGDLL -D_FILE_OFFSET_BITS=64 -D_UNICODE -D__WXGTK3__ -D__WXGTK__ -isystem /usr/lib/wx/include/gtk3-unicode-3.2 -isystem /usr/include/wx-3.2  -o CMakeFiles/HylinClicker.dir/main.cpp.o -c /home/hypr/Documents/Projects/HylinClicker/main.cpp",
+  "file": "/home/hypr/Documents/Projects/HylinClicker/main.cpp",
+  "output": "CMakeFiles/HylinClicker.dir/main.cpp.o"
+}
+]
